@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hazchem-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-hazchem-check-hero-en-light.webp" width="100%" alt="dsh-hazchem-check हीरो चित्र: चार पंक्तियों का रासायनिक रजिस्टर, जिसमें अमोनिया 620 t उसी रजिस्टर में लिखे 500 t थ्रेशोल्ड से अधिक है, फिर भी निर्णय «नहीं» है; HZ-003 इस पंक्ति को चिह्नित करता है और निर्णय समीक्षक के पास रहता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-hero-en-light.webp" width="100%" alt="dsh-hazchem-check हीरो चित्र: चार पंक्तियों का रासायनिक रजिस्टर, जिसमें अमोनिया 620 t उसी रजिस्टर में लिखे 500 t थ्रेशोल्ड से अधिक है, फिर भी निर्णय «नहीं» है; HZ-003 इस पंक्ति को चिह्नित करता है और निर्णय समीक्षक के पास रहता है">
 </picture>
 
 # dsh-hazchem-check
@@ -47,11 +47,11 @@ dsh plugin --profile <name> add dsh-hazchem-check
 - **आपको क्या मिलता है**: «कौन-सी पंक्ति, कौन-सा कॉलम, क्या कम है, कैसे ठीक करें» की सूची; जो जाँच नहीं चल सकीं वे `skipped` में कारण सहित दिखती हैं।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hazchem-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-hazchem-check-flow-v5-light.svg" width="100%" alt="dsh-hazchem-check संरचना: सामग्री चैनल (JSON/YAML → parseTable → rows[]) और नियम चैनल (rules/hazchem-check.yaml → loadRulesetFile → HZ-001..HZ-008) समानांतर लोड होकर runTableCheck में मिलते हैं; रिपोर्ट फिर issues[] (कौन-सी पंक्ति, कौन-सा स्तंभ, क्या अंतर) और skipped[] (न चली जाँचें और उनका कारण) में बँटती है; निर्णय समीक्षक के पास रहता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-flow-v5-light.svg" width="100%" alt="dsh-hazchem-check संरचना: सामग्री चैनल (JSON/YAML → parseTable → rows[]) और नियम चैनल (rules/hazchem-check.yaml → loadRulesetFile → HZ-001..HZ-008) समानांतर लोड होकर runTableCheck में मिलते हैं; रिपोर्ट फिर issues[] (कौन-सी पंक्ति, कौन-सा स्तंभ, क्या अंतर) और skipped[] (न चली जाँचें और उनका कारण) में बँटती है; निर्णय समीक्षक के पास रहता है">
 </picture>
 
-![dsh-hazchem-check का असली टर्मिनल रन](docs/assets/dsh-hazchem-check-demo.gif)
+![dsh-hazchem-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

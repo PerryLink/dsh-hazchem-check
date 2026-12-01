@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hazchem-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-hazchem-check-hero-zh-light.webp" width="100%" alt="dsh-hazchem-check 配图：危险化学品台账四行中，液氨 620 t 超过台账自填的临界量 500 t 却仍写「否」，被 HZ-003 标出；下方为差异摘要与人工复核">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-hero-zh-light.webp" width="100%" alt="dsh-hazchem-check 配图：危险化学品台账四行中，液氨 620 t 超过台账自填的临界量 500 t 却仍写「否」，被 HZ-003 标出；下方为差异摘要与人工复核">
 </picture>
 
 # dsh-hazchem-check
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-hazchem-check
 
 ## 它是什么
 
-![dsh-hazchem-check 真实终端运行](docs/assets/dsh-hazchem-check-demo.gif)
+![dsh-hazchem-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -53,8 +53,8 @@ dsh plugin --profile <name> add dsh-hazchem-check
 - **它交什么**：一份「哪一行、哪一栏、差什么、怎么补」的清单；没能执行的检查逐条列入 `skipped` 并写明原因。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hazchem-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-hazchem-check-flow-v5-light.svg" width="100%" alt="dsh-hazchem-check 结构图：材料通道（JSON/YAML → parseTable → rows[]）与规则通道（rules/hazchem-check.yaml → loadRulesetFile → HZ-001..HZ-008）并行装载，在 runTableCheck 合流执行；报告再分流为 issues[]（哪一行、哪一栏、差什么）与 skipped[]（未能执行的检查及原因）；结论留给审核人">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-flow-v5-light.svg" width="100%" alt="dsh-hazchem-check 结构图：材料通道（JSON/YAML → parseTable → rows[]）与规则通道（rules/hazchem-check.yaml → loadRulesetFile → HZ-001..HZ-008）并行装载，在 runTableCheck 合流执行；报告再分流为 issues[]（哪一行、哪一栏、差什么）与 skipped[]（未能执行的检查及原因）；结论留给审核人">
 </picture>
 
 ## 三步上手

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hazchem-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-hazchem-check-hero-en-light.webp" width="100%" alt="Portada de dsh-hazchem-check: un registro de cuatro filas en el que el amoníaco, con 620 t, supera el umbral de 500 t que el propio registro declara pero el veredicto sigue diciendo «No»; HZ-003 lo señala y el veredicto queda en manos del revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-hero-en-light.webp" width="100%" alt="Portada de dsh-hazchem-check: un registro de cuatro filas en el que el amoníaco, con 620 t, supera el umbral de 500 t que el propio registro declara pero el veredicto sigue diciendo «No»; HZ-003 lo señala y el veredicto queda en manos del revisor">
 </picture>
 
 # dsh-hazchem-check
@@ -47,11 +47,11 @@ No decide si una unidad constituye una fuente de peligro mayor, si debe registra
 - **Qué recibe**: una lista de «qué fila, qué columna, qué falta, cómo corregirlo»; cada comprobación que no pudo ejecutarse aparece en `skipped` con su motivo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hazchem-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-hazchem-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-hazchem-check: el canal de material (JSON/YAML → parseTable → rows[]) y el canal de reglas (rules/hazchem-check.yaml → loadRulesetFile → HZ-001..HZ-008) se cargan en paralelo y se unen en runTableCheck; el informe se divide en issues[] (qué fila, qué columna, qué difiere) y skipped[] (comprobaciones no ejecutadas y su motivo); el veredicto queda en manos del revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-hazchem-check: el canal de material (JSON/YAML → parseTable → rows[]) y el canal de reglas (rules/hazchem-check.yaml → loadRulesetFile → HZ-001..HZ-008) se cargan en paralelo y se unen en runTableCheck; el informe se divide en issues[] (qué fila, qué columna, qué difiere) y skipped[] (comprobaciones no ejecutadas y su motivo); el veredicto queda en manos del revisor">
 </picture>
 
-![dsh-hazchem-check: ejecución real de terminal](docs/assets/dsh-hazchem-check-demo.gif)
+![dsh-hazchem-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 
