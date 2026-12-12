@@ -16,6 +16,62 @@
         "ruleId": "HZ-003",
         "count": 1
       }
+    },
+    {
+      "name": "exactly-at-threshold-is-over",
+      "material": "HZ-003-equal-yes.json",
+      "expect": {
+        "ruleId": "HZ-003",
+        "count": 0
+      }
+    },
+    {
+      "name": "exactly-at-threshold-says-no",
+      "material": "HZ-003-equal-no.json",
+      "expect": {
+        "ruleId": "HZ-003",
+        "count": 1
+      }
+    },
+    {
+      "name": "kg-below-threshold-says-no",
+      "material": "HZ-003-kg-1500-no.json",
+      "expect": {
+        "ruleId": "HZ-003",
+        "count": 0
+      }
+    },
+    {
+      "name": "kg-below-threshold-says-yes",
+      "material": "HZ-003-kg-5000-yes.json",
+      "expect": {
+        "ruleId": "HZ-003",
+        "count": 1
+      }
+    },
+    {
+      "name": "kg-below-threshold-says-no-5000",
+      "material": "HZ-003-kg-5000-no.json",
+      "expect": {
+        "ruleId": "HZ-003",
+        "count": 0
+      }
+    },
+    {
+      "name": "missing-unit-is-reported",
+      "material": "HZ-003-unit-missing.json",
+      "expect": {
+        "ruleId": "HZ-003",
+        "count": 1
+      }
+    },
+    {
+      "name": "unknown-unit-is-reported",
+      "material": "HZ-003-unit-unknown.json",
+      "expect": {
+        "ruleId": "HZ-003",
+        "count": 1
+      }
     }
   ]
 }
