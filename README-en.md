@@ -7,7 +7,7 @@
 
 # dsh-hazchem-check
 
-Current version `0.2.21`.
+Current version `0.2.22`.
 
 **Check a hazardous-chemical register and its major-hazard-source record for completeness and threshold arithmetic — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
@@ -293,6 +293,15 @@ The tool works in both `native` and `ptc` modes; for batch work (a whole registe
 - **`dsh plugin add` refuses the package as incompatible.** The peer range covers `0.1.x` and `0.2.x`; if your runtime sits outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version dsh-hazchem-check@0.1.0 --dsh-version <runtime> --accept-risk`
 - **`check` reports `manifest-peers` as failed.** The static checker compares against a hard-coded peer range that predates the 0.2 line. The runtime enforces peer compatibility at install time, so the declared range is the correct one; this is a known upstream issue in `dsh-plugin-dev`.
 - **Times look shifted.** All arithmetic is wall-clock on the input strings, with no timezone conversion.
+
+## What it does not do
+
+- **It does not issue findings of fact.** It lists only the differences it can point to inside the material, together with the basis it cites; it does not decide compliance, assign liability, or replace the reviewer. It does not decide whether a unit constitutes a major hazard source, must be registered or assessed, nor whether a chemical is a hazardous chemical or a major hidden danger. The conclusion stays with safety assessment and safety management professionals.
+- **It does not go online, call a model, or upload the material.** All checking happens locally (pure ESM, no network requests, no telemetry); the material never leaves your machine.
+- **It does not modify the source material.** The tool only reads the text you hand it; the original is never written, moved, or overwritten.
+- **Its rules cover only the clauses declared in the rule pack.** This pack implements 8 rules, HZ-001–HZ-008; anything the rules do not cover is not judged, a clean result is not proof of absence, and every check that could not run is listed in `skipped` with its reason. The rule pack embeds no threshold values and performs no multi-substance summation; thresholds and verdicts are compared only against the numbers the register itself states.
+- **It accepts JSON/YAML input only.** It does not parse Excel, Word, PDF, or scanned pages, and does no OCR; convert Excel to JSON/YAML first. Input it cannot parse is reported as such, never guessed at.
+- **It does not promise to replace professional judgement.** An empty `issues` list is not a pass; read `issues` together with `skipped`, then apply the judgement of safety assessment and safety management professionals.
 
 ## Compatibility
 

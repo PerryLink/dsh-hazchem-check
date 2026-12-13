@@ -7,6 +7,8 @@
 
 # dsh-hazchem-check
 
+Versão atual `0.2.22`.
+
 **Verifica a completude e a aritmética de limiares de um registo de produtos químicos perigosos e da sua identificação de fontes de perigo maior — devolve uma lista de que linha, que coluna e o que falta; o veredicto fica com o revisor.**
 
 Complemento verificador de apenas dados para o DeepSeek Harness: lê um registo de produtos químicos perigosos (o cabeçalho do local mais uma linha por substância), aplica o pacote de regras versionado que traz (HZ-001..HZ-008) e lista apenas as diferenças que consegue apontar dentro do registo — nunca um veredicto de conformidade, nunca uma atribuição de responsabilidade.
@@ -290,6 +292,15 @@ A ferramenta funciona nos modos `native` e `ptc`; para trabalho em lote (um regi
 - **`dsh plugin add` recusa o pacote por incompatibilidade.** O intervalo de peers cobre `0.1.x` e `0.2.x`; se o seu runtime ficar fora dele, conceda uma isenção explícita: `dsh plugin --profile <name> allow-version dsh-hazchem-check@0.1.0 --dsh-version <runtime> --accept-risk`
 - **O `check` reporta `manifest-peers` como falha.** O verificador estático compara com um intervalo de peers fixo no código anterior à linha 0.2; o runtime aplica a compatibilidade de peers na instalação, pelo que o intervalo declarado é o correto. É um problema conhecido do `dsh-plugin-dev`.
 - **As horas parecem deslocadas.** Toda a aritmética é de relógio de parede sobre as cadeias de entrada, sem conversão de fuso horário.
+
+## O que ele não faz
+
+- **Não emite juízos de fato.** Apenas enumera as divergências que consegue apontar dentro do material e a base que cita; não dita conformidade, não atribui responsabilidade nem substitui o revisor. Não decide se uma unidade constitui uma fonte de risco maior, se tem de ser registada ou avaliada, nem se uma substância é perigosa ou constitui um risco oculto maior. A conclusão fica com profissionais de avaliação e gestão de segurança.
+- **Não acede à rede, não chama nenhum modelo nem envia o material.** Toda a verificação acontece localmente (ESM puro, sem pedidos de rede nem telemetria); o material não sai da sua máquina.
+- **Não modifica o material original.** A ferramenta apenas lê o texto que você entrega; o original nunca é escrito, movido ou substituído.
+- **As suas regras cobrem apenas as cláusulas declaradas no pacote de regras.** Este pacote implementa 8 regras, HZ-001–HZ-008; o que as regras não cobrem não é julgado, um resultado limpo não prova ausência e cada verificação que não pôde ser executada é listada em `skipped` com o motivo. O pacote de regras não incorpora valores-limite nem soma várias substâncias; os limites e os veredictos são comparados apenas com os números que o próprio registo declara.
+- **Aceita apenas entrada JSON/YAML.** Não analisa Excel, Word, PDF ou páginas digitalizadas nem faz OCR; converta primeiro o Excel em JSON/YAML. O que não consegue analisar é relatado como tal, nunca adivinhado.
+- **Não promete substituir o juízo profissional.** Uma lista `issues` vazia não equivale a aprovação; leia `issues` junto com `skipped` e aplique o juízo de profissionais de avaliação e gestão de segurança.
 
 ## Compatibilidade
 
