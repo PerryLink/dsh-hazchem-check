@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-hero-en-light.webp" width="100%" alt="Portada de dsh-hazchem-check: un registro de cuatro filas en el que el amoníaco, con 620 t, supera el umbral de 500 t que el propio registro declara pero el veredicto sigue diciendo «No»; HZ-003 lo señala y el veredicto queda en manos del revisor">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de la herramienta dsh-hazchem-check: la llamada hazchem_check expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de salida">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>hazchem_check</code> — la ruta del registro de productos químicos peligrosos como entrada y el informe Markdown real de la herramienta como salida. La sesión es un fixture construido a partir de la salida real y cargado por el host, no un mockup.</sub>
 
 # dsh-hazchem-check
 
-Versión actual `0.2.22`.
+Versión actual `0.2.23`.
 
 **Comprueba la completitud y la aritmética de umbrales de un registro de productos químicos peligrosos y de su identificación de fuentes de peligro mayor: obtiene una lista de qué fila, qué columna y qué falta; el veredicto queda en manos del revisor.**
 
@@ -342,7 +341,7 @@ node samples/quickstart/run.mjs --json
 # => {"tool":"hazchem_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":0}
 ```
 
-La entrada del ejemplo está en `samples/quickstart/input/`, la salida esperada en `samples/quickstart/expected/result.json` y una captura en `docs/assets/quickstart.png`. Las imágenes de los README se generan programáticamente con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) y se pueden volver a ejecutar sin riesgo; el antiguo diagrama de flujo de una sola versión y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos, mientras que los README solo referencian el nuevo par claro/oscuro.
+La entrada del ejemplo está en `samples/quickstart/input/`, la salida esperada en `samples/quickstart/expected/result.json` y una captura en `docs/assets/quickstart.png`. El diagrama de estructura y los banners hero programáticos se siguen generando con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow dibuja el banner hero localizado, un SVG escrito a mano dibuja el diagrama de estructura; se pueden reejecutar sin riesgo: `python scripts/gen-readme-assets.py`); el **hero del README es ahora una captura real**, `docs/assets/dsh-hazchem-check-tool-card-2026-12-13.png`, tomada con Playwright después de que la interfaz web de DSH dsh-v0.3.0-rc.1 renderizara una sesión fixture con la salida real de la herramienta creada por la tubería de `00-live/fleet-2026-12-13/assets/toolview-capture/` en un `DSH_HOME` aislado (2026-12-13). Los banners hero generados antiguos, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 Topics: `deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `hazchem`
 

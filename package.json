@@ -1,6 +1,6 @@
 {
   "name": "dsh-hazchem-check",
-  "version": "0.2.22",
+  "version": "0.2.23",
   "description": "危险化学品临界量与重大危险源辨识核对（按储存量与临界量核对台账自洽，仅提示差异，不作出定性结论）",
   "type": "module",
   "main": "lib/index.mjs",
@@ -27,6 +27,7 @@
     "CHANGELOG.md",
     "SECURITY.md",
     "docs/assets/quickstart.png",
+    "docs/assets/dsh-hazchem-check-tool-card-2026-12-13.png",
     "samples",
     "TROUBLESHOOTING.md"
   ],
