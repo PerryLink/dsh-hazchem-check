@@ -7,7 +7,7 @@
 
 # dsh-hazchem-check
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 **核对危险化学品台账与重大危险源辨识记录的齐备与算术——输出「哪一行、哪一栏、差什么」的清单，结论留给审核人。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-hazchem-check
 
 ## 它是什么
 
-![dsh-hazchem-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-demo.gif)
+![dsh-hazchem-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-hazchem-check` 读取一份危险化学品台账与其重大危险源辨识记录——厂区表头加每种化学品一行——核对这份台账自身的齐备与算术：每种化学品是否写明名称与危险性类别、储存量是否可解析为数值、是否记录了临界量、「是否重大危险源」的判定是否与台账自己写的储存量和临界量的关系相符、有储存量的化学品是否记录了安全技术说明书编号、CAS 号是否重复、表头是否声明辨识依据、品名栏是否残留模板占位符。
 

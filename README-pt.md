@@ -51,9 +51,9 @@ Não decide se uma unidade constitui uma fonte de perigo maior, se tem de ser re
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-hazchem-check: o canal de material (JSON/YAML → parseTable → rows[]) e o canal de regras (rules/hazchem-check.yaml → loadRulesetFile → HZ-001..HZ-008) carregam em paralelo e convergem em runTableCheck; o relatório divide-se em issues[] (que linha, que coluna, o que difere) e skipped[] (verificações não executadas e o motivo); o veredicto fica com o revisor">
 </picture>
 
-![dsh-hazchem-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-demo.gif)
+![dsh-hazchem-check: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 ## Instalação em três passos
 

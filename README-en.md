@@ -7,7 +7,7 @@
 
 # dsh-hazchem-check
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Check a hazardous-chemical register and its major-hazard-source record for completeness and threshold arithmetic — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
@@ -122,9 +122,9 @@ Every PerryLink plugin is listed in the built-in DSH Desktop market: **Market �
 
 ### Examples
 
-![dsh-hazchem-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-demo.gif)
+![dsh-hazchem-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-hazchem-check/main/docs/assets/dsh-hazchem-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 These are the plugin's real entry points; install once, then call one. The first row of the table below is the detailed walkthrough, the remaining rows are short cases. The detailed walkthrough is this plugin's **real output** on its own `HZ-002` test fixture — not a mock-up: the rule pack never fabricates citations, so every finding names the clause it applies and states that the clause text was not obtained this pass.
 
