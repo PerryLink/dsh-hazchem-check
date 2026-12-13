@@ -289,7 +289,7 @@ The tool works in both `native` and `ptc` modes; for batch work (a whole registe
 - **`HZ-007` fires on one substance in two warehouses.** That is a legitimate register shape — say so in the storage-location column and disable the rule if your register is organised that way.
 - **A rule did not run.** Read the `skipped` array; it names the rule id and the reason.
 - **The plugin installs but the tool never appears.** Check that `main` resolves to `lib/index.mjs` and that `pnpm run build` produced it; a wrong `main` makes the loader skip the entry silently.
-- **`dsh plugin add` refuses the package as incompatible.** The peer range covers `0.1.x` and `0.2.x`; if your runtime sits outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version dsh-hazchem-check@0.1.0 --dsh-version <runtime> --accept-risk`
+- **`dsh plugin add` refuses the package as incompatible.** The peer range covers `0.1.x` and `0.2.x`; if your runtime sits outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version dsh-hazchem-check@<version> --dsh-version <runtime> --accept-risk`
 - **`check` reports `manifest-peers` as failed.** The static checker compares against a hard-coded peer range that predates the 0.2 line. The runtime enforces peer compatibility at install time, so the declared range is the correct one; this is a known upstream issue in `dsh-plugin-dev`.
 - **Times look shifted.** All arithmetic is wall-clock on the input strings, with no timezone conversion.
 

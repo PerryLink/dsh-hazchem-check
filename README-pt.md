@@ -288,7 +288,7 @@ A ferramenta funciona nos modos `native` e `ptc`; para trabalho em lote (um regi
 - **O `HZ-007` assinala uma substância presente em dois armazéns.** É uma forma legítima de registo: indique-o na coluna de localização e desative a regra se o seu registo se organizar assim.
 - **Uma regra não foi executada.** Leia o vetor `skipped`; indica o id da regra e o motivo.
 - **O complemento instala mas a ferramenta não aparece.** Confirme que `main` resolve para `lib/index.mjs` e que `pnpm run build` o gerou; um `main` errado faz o carregador ignorar a entrada em silêncio.
-- **`dsh plugin add` recusa o pacote por incompatibilidade.** O intervalo de peers cobre `0.1.x` e `0.2.x`; se o seu runtime ficar fora dele, conceda uma isenção explícita: `dsh plugin --profile <name> allow-version dsh-hazchem-check@0.1.0 --dsh-version <runtime> --accept-risk`
+- **`dsh plugin add` recusa o pacote por incompatibilidade.** O intervalo de peers cobre `0.1.x` e `0.2.x`; se o seu runtime ficar fora dele, conceda uma isenção explícita: `dsh plugin --profile <name> allow-version dsh-hazchem-check@<version> --dsh-version <runtime> --accept-risk`
 - **O `check` reporta `manifest-peers` como falha.** O verificador estático compara com um intervalo de peers fixo no código anterior à linha 0.2; o runtime aplica a compatibilidade de peers na instalação, pelo que o intervalo declarado é o correto. É um problema conhecido do `dsh-plugin-dev`.
 - **As horas parecem deslocadas.** Toda a aritmética é de relógio de parede sobre as cadeias de entrada, sem conversão de fuso horário.
 
