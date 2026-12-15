@@ -2,9 +2,13 @@
 
 ## [Unreleased]
 
+## [0.2.24] - 2026-12-15
+
 ### Fixed
 
 - Docs: the `allow-version` troubleshooting example hard-coded `dsh-hazchem-check@0.1.0`, a version that no longer exists on npm; it now uses the `@<version>` placeholder so it cannot drift from the package version. No code change.
+
+- Audit follow-ups and release metadata refresh; DSH 0.3.x compatibility documentation alignment.
 
 ## [0.2.23] - 2026-12-13
 
