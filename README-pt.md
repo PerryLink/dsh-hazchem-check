@@ -6,7 +6,7 @@
 
 # dsh-hazchem-check
 
-Versão atual `0.2.25`.
+Versão atual `0.2.26`.
 
 **Verifica a completude e a aritmética de limiares de um registo de produtos químicos perigosos e da sua identificação de fontes de perigo maior — devolve uma lista de que linha, que coluna e o que falta; o veredicto fica com o revisor.**
 
