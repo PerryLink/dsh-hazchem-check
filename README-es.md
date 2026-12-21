@@ -6,7 +6,7 @@
 
 # dsh-hazchem-check
 
-Versión actual `0.2.26`.
+Versión actual `0.2.27`.
 
 **Comprueba la completitud y la aritmética de umbrales de un registro de productos químicos peligrosos y de su identificación de fuentes de peligro mayor: obtiene una lista de qué fila, qué columna y qué falta; el veredicto queda en manos del revisor.**
 

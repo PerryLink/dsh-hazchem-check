@@ -6,7 +6,7 @@
 
 # dsh-hazchem-check
 
-Current version `0.2.26`.
+Current version `0.2.27`.
 
 **Check a hazardous-chemical register and its major-hazard-source record for completeness and threshold arithmetic — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
