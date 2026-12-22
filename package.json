@@ -1,6 +1,6 @@
 {
   "name": "dsh-hazchem-check",
-  "version": "0.2.27",
+  "version": "0.2.28",
   "description": "DeepSeek Harness 纯本地只读危险化学品台账核查插件，按 GB 18218—2018 核对储存量、临界量、重大危险源判定自洽、SDS 编号与 CAS 唯一性并输出差异清单",
   "type": "module",
   "main": "lib/index.mjs",
