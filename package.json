@@ -1,7 +1,7 @@
 {
   "name": "dsh-hazchem-check",
   "version": "0.2.27",
-  "description": "危险化学品临界量与重大危险源辨识核对（按储存量与临界量核对台账自洽，仅提示差异，不作出定性结论）",
+  "description": "DeepSeek Harness 纯本地只读危险化学品台账核查插件，按 GB 18218—2018 核对储存量、临界量、重大危险源判定自洽、SDS 编号与 CAS 唯一性并输出差异清单",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -29,7 +29,8 @@
     "docs/assets/quickstart.png",
     "docs/assets/dsh-hazchem-check-tool-card-2026-12-13.png",
     "samples",
-    "TROUBLESHOOTING.md"
+    "TROUBLESHOOTING.md",
+    "docs/*.md"
   ],
   "scripts": {
     "check": "pnpm run typecheck && pnpm test && pnpm run check:citations && pnpm run check:readmes && pnpm run verify:self-contained && pnpm run check:lockfile",
@@ -70,7 +71,9 @@
     "dsh",
     "dsh-plugin",
     "cordis",
-    "hazchem"
+    "hazchem",
+    "gb18218",
+    "safety-check"
   ],
   "author": {
     "name": "PerryLink"
