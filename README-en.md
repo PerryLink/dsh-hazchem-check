@@ -28,6 +28,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Offline re
 dsh plugin --profile <name> add dsh-hazchem-check
 ```
 
+### Try this first after install
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(Bundled sample: `samples/quickstart/input/HZ-001-unsafe.json`)*
+
+
 2. Enable it in your profile patch (defaults use `rules/hazchem-check.yaml` automatically):
 
 ```yaml
@@ -39,11 +46,16 @@ dsh plugin --profile <name> add dsh-hazchem-check
 3. Verify registration and run the bundled sample (run `pnpm run build` first to emit `lib/`):
 
 ```sh
+# macOS / Linux
 dsh --profile <name> --dump-config | grep 'dsh-hazchem-check'
+# Windows PowerShell
+dsh --profile <name> --dump-config | Select-String 'dsh-hazchem-check'
 node samples/quickstart/run.mjs --json
 ```
 
 Expected output summary: `{"tool":"hazchem_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":0}` (matching `samples/quickstart/expected/result.json`). Uninstall via `dsh plugin --profile <name> remove dsh-hazchem-check`.
+
+**First-run chat prompt:** *"Run `hazchem_check` on my hazardous-chemicals ledger sample and list any missing SDS/UN codes or storage compliance warnings."*
 
 ## Core Capabilities
 

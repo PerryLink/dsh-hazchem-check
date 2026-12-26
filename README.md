@@ -28,6 +28,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线�
 dsh plugin --profile <name> add dsh-hazchem-check
 ```
 
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(自带样例路径：`samples/quickstart/input/HZ-001-unsafe.json`，零准备直接可测)*
+
+
 2. 在 profile patch 中启用插件（默认即可运行，自动使用随包 `rules/hazchem-check.yaml`）：
 
 ```yaml
@@ -39,11 +46,16 @@ dsh plugin --profile <name> add dsh-hazchem-check
 3. 验证插件已加载，并用仓库自带样例运行一次（需先执行 `pnpm run build` 生成 `lib/`）：
 
 ```sh
+# macOS / Linux
 dsh --profile <name> --dump-config | grep 'dsh-hazchem-check'
+# Windows PowerShell
+dsh --profile <name> --dump-config | Select-String 'dsh-hazchem-check'
 node samples/quickstart/run.mjs --json
 ```
 
 期望输出摘要：`{"tool":"hazchem_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":0}`（对应 `samples/quickstart/expected/result.json`）。卸载请执行 `dsh plugin --profile <name> remove dsh-hazchem-check`。
+
+**首跑对话示例**：*「用 `hazchem_check` 核验我的危化品台账样例，列出缺失的 SDS/UN 编号或储运合规告警。」*
 
 ## 核心能力
 
