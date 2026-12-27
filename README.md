@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 > **P0 法规时效预警（2026-05-01）**：《中华人民共和国危险化学品安全法》（主席令第 64 号）已于 2026-05-01 施行，原《危险化学品安全管理条例》（国务院令第 591 号）已于 2026-11-05 废止。更新规则前请人工核对新法逐字条文。
@@ -57,6 +57,11 @@ node samples/quickstart/run.mjs --json
 
 **首跑对话示例**：*「用 `hazchem_check` 核验我的危化品台账样例，列出缺失的 SDS/UN 编号或储运合规告警。」*
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **八条规则覆盖危化品台账齐备与算术**：核对品名与危险性类别（`HZ-001`）、储存量数字解析（`HZ-002`）、储存量与临界量对比及判定结论自洽（`HZ-003`）、临界量填写（`HZ-004`）、表头辨识依据（`HZ-005`）、有储存量行的 SDS 编号（`HZ-006`）、CAS 号去重（`HZ-007`）与品名占位符排查（`HZ-008`）。
@@ -96,7 +101,7 @@ node samples/quickstart/run.mjs --json
 
 ## 兼容性
 
-- **宿主与运行时**：DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0`、Node.js `>=24.9.0 <25`、包管理器 `pnpm@11.7.0`。
+- **宿主与运行时**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`、Node.js `>=24.9.0 <25`、包管理器 `pnpm@11.7.0`。
 - **变更记录**：版本演进与历史调整见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 扩展与进阶
