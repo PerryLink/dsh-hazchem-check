@@ -5,8 +5,8 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · 纯离线本地只读插件
-<!-- automd:compat -->
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式） · Node `^24.22.3 || >=26.13.1` · 纯离线本地只读插件
+<!-- /automd:compat -->
 
 > **P0 法规时效预警（2026-05-01）**：《中华人民共和国危险化学品安全法》（主席令第 64 号）已于 2026-05-01 施行，原《危险化学品安全管理条例》（国务院令第 591 号）已于 2026-11-05 废止。更新规则前请人工核对新法逐字条文。
 
@@ -101,7 +101,7 @@ node samples/quickstart/run.mjs --json
 
 ## 兼容性
 
-- **宿主与运行时**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`、Node.js `>=24.9.0 <25 || >=26.13.1`、包管理器 `pnpm@11.7.0`。
+- **宿主与运行时**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式）、Node.js `^24.22.3 || >=26.13.1`、包管理器 `pnpm@11.7.0`。
 - **变更记录**：版本演进与历史调整见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 扩展与进阶
@@ -135,3 +135,4 @@ pnpm run check
 `pnpm run check` 依次执行类型检查、单元测试、引文守卫（`check:citations`）、README 同步校验、自包含校验与锁文件检查。本项目采用 [Apache-2.0](LICENSE) 许可证。
 
 <!-- automd:footer -->
+<!-- /automd:footer -->
